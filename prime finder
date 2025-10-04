@@ -1,0 +1,15 @@
+name ="admin"
+passwordd = 1234
+x = 0
+while x < 3 :
+    username = input("enter your usename: "  )
+    passworddd = int(input("enter your password: " ))
+    if passworddd == passwordd and username == name:
+        number = int(input("enter a number: " ))
+        for i in range(number):
+            if i >1 and i%2 == 0:
+                print( i)
+        break
+    x=x+1
+else:
+    print("Account locked")
